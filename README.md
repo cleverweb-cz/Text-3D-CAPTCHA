@@ -1,9 +1,11 @@
 # Text 3D CAPTCHA
 **Simple axonometric 3D text CAPTCHA**
 
+**This is an archived library. Don't you dare use it, because it will no longer work.**
+
 ![Text 3D CAPTCHA](./example/example.svg)
 
-- Creates an axonometric letter projection that is difficult to read for OCR, but easy for humans.
+- Creates an axonometric letter projection that is ~~difficult to read for OCR~~, but easy for humans.
 - Uses the built-in bitmap fonts of the PHP GD library to create the source height-map array.
 - Random noise is applied to the source map so that the result is not deterministic.
 - The output is raster PNG or vector SVG.
